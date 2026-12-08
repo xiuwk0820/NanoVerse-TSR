@@ -2,7 +2,8 @@
   <h1 align="center">NanoVerse-TSR</h1>
   <p align="center"><strong>Contrastive Learning-Driven Traffic Sign Recognition</strong></p>
   <p align="center">
-    <a href="https://ieeexplore.ieee.org/document/3704014">IEEE Sensors Journal 2026</a> ·
+    <a href="https://doi.org/10.1109/JSEN.2026.3704014">Paper · IEEE Sensors Journal 2026</a> ·
+    <a href="https://xiuwk0820.github.io/NanoVerse-TSR/">Project Page</a> ·
     Sun Yat-sen University
   </p>
 </p>
@@ -103,7 +104,7 @@ Release checklist. Tick these as assets go public.
 - [ ] Replace **Coming soon** links in this README after the first Release
 - [ ] Add a short inference demo video / extra qualitative figures
 
-Watch [Releases](https://github.com/xiuwk0820-collab/NanoVerse-TSR/releases) for updates.
+Watch [Releases](https://github.com/xiuwk0820/NanoVerse-TSR/releases) for updates.
 
 ---
 
@@ -112,7 +113,7 @@ Watch [Releases](https://github.com/xiuwk0820-collab/NanoVerse-TSR/releases) for
 ### 1. Clone & install
 
 ```bash
-git clone https://github.com/xiuwk0820-collab/NanoVerse-TSR.git
+git clone https://github.com/xiuwk0820/NanoVerse-TSR.git
 cd NanoVerse-TSR
 
 python -m venv .venv && source .venv/bin/activate
